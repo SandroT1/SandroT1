@@ -1,4 +1,6 @@
-## Hi there 👋
+<img src="Banner_Github.jpg" alt="Banner" width="100%">
+
+### Hola, soy Sandro 👋
 
 <!--
 **SandroT1/SandroT1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
